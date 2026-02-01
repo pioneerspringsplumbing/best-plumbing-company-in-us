@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hook Agency: Best Plumbing Marketing Services in USA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        /* Navigation */
+        nav {
+            background: linear-gradient(135deg, #1a73e8 0%, #1e88e5 100%);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a73e8 0%, #1e88e5 100%);
+            color: white;
+            padding: 5rem 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 0.9rem 2.5rem;
+            background-color: #ff6b35;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-button:hover {
+            background-color: #e55a25;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            margin: 2rem 0;
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #1a73e8;
+            margin-bottom: 1.5rem;
+            font-size: 2.2rem;
+            border-bottom: 3px solid #ff6b35;
+            padding-bottom: 0.8rem;
+        }
+
+        h3 {
+            color: #1e88e5;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Service Cards */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #1a73e8;
+            transition: all 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+            border-left-color: #ff6b35;
+        }
+
+        .service-card h4 {
+            color: #1a73e8;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        .service-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .service-card li {
+            padding: 0.4rem 0;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .service-card li:before {
+            content: "✓ ";
+            color: #ff6b35;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        /* Stats Section */
+        .stats {
+            background: linear-gradient(135deg, #1a73e8 0%, #1e88e5 100%);
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .stat-item h4 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            font-size: 1rem;
+            opacity: 0.9;
+            color: white;
+        }
+
+        /* Testimonial */
+        .testimonial {
+            background: #f0f4ff;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 5px solid #ff6b35;
+            margin-top: 2rem;
+            font-style: italic;
+        }
+
+        .testimonial p {
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: #1a73e8;
+            font-style: normal;
+        }
+
+        /* Comparison Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1.5rem;
+            background: white;
+        }
+
+        .comparison-table th {
+            background-color: #1a73e8;
+            color: white;
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .comparison-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+
+        .comparison-table tr:hover {
+            background-color: #f0f4ff;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #ff6b35 0%, #ff8555 100%);
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .cta-section h2 {
+            color: white;
+            border-bottom-color: white;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            color: white;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-button-white {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background-color: white;
+            color: #ff6b35;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-button-white:hover {
+            background-color: #f0f0f0;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .footer-link {
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        .footer-link:hover {
+            opacity: 0.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🔧 Hook Agency</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-choose">Why Choose Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Hook Agency: The Best Plumbing Marketing Services in USA</h1>
+            <p>Transform Your Plumbing Business with Data-Driven Digital Marketing</p>
+            <a href="https://hookagency.com/" class="cta-button" target="_blank">Learn More</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Introduction -->
+        <div class="section">
+            <h2>Why Hook Agency Stands Out</h2>
+            <p>
+                As a specialized digital marketing agency focused on home services, Hook Agency has earned its reputation as America's premier choice for plumbing companies seeking to dominate their local markets. With over 150 five-star Google reviews, recognition as a top small business to work for, and ranking #2031 on the INC. 5000 list, Hook Agency delivers measurable results for growth-mode companies.
+            </p>
+            <p>
+                Unlike generalist agencies that spread expertise across multiple industries, Hook Agency exclusively focuses on plumbing and home services professionals, understanding the unique challenges and opportunities in your market.
+            </p>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats">
+            <div class="stat-item">
+                <h4>150+</h4>
+                <p>Five-Star Google Reviews</p>
+            </div>
+            <div class="stat-item">
+                <h4>#2031</h4>
+                <p>INC. 5000 Ranking</p>
+            </div>
+            <div class="stat-item">
+                <h4>#6</h4>
+                <p>Best Small Business to Work For</p>
+            </div>
+            <div class="stat-item">
+                <h4>92.98%</h4>
+                <p>Increase in Organic Leads (YoY)</p>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <div class="section" id="services">
+            <h2>Comprehensive Digital Marketing Services</h2>
+            <p>Hook Agency provides a focused suite of services designed to generate qualified leads and dominate local search results for plumbing businesses:</p>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <h4>💻 Custom Website Design</h4>
+                    <ul>
+                        <li>Fully custom WordPress websites</li>
+                        <li>Complete client ownership</li>
+                        <li>SEO-focused architecture</li>
+                        <li>Mobile-responsive design</li>
+                        <li>Conversion optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h4>🔍 Transparent SEO</h4>
+                    <ul>
+                        <li>Comprehensive keyword research</li>
+                        <li>Suburb-specific optimization</li>
+                        <li>Technical SEO expertise</li>
+                        <li>Authoritative backlink building</li>
+                        <li>Monthly documentation</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h4>📊 PPC Ad Management</h4>
+                    <ul>
+                        <li>Tightly managed Google Ads</li>
+                        <li>Continuous optimization</li>
+                        <li>A/B testing programs</li>
+                        <li>Budget maximization</li>
+                        <li>Real-time monitoring</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h4>📝 Content Marketing</h4>
+                    <ul>
+                        <li>SEO-integrated strategies</li>
+                        <li>Service page optimization</li>
+                        <li>Blog content creation</li>
+                        <li>Authority building</li>
+                        <li>High-value keywords</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h4>📞 Lead Generation & Tracking</h4>
+                    <ul>
+                        <li>Call tracking implementation</li>
+                        <li>Form fill analysis</li>
+                        <li>Lead quality assessment</li>
+                        <li>Follow-up coaching</li>
+                        <li>Performance monitoring</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h4>📈 Analytics & Reporting</h4>
+                    <ul>
+                        <li>Live marketing dashboards</li>
+                        <li>Monthly reporting calls</li>
+                        <li>Transparent documentation</li>
+                        <li>Impact-focused metrics</li>
+                        <li>Real results tracking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose Hook -->
+        <div class="section" id="why-choose">
+            <h2>Why Plumbing Businesses Choose Hook Agency</h2>
+
+            <h3>Industry Specialization</h3>
+            <p>
+                Hook Agency exclusively focuses on home services contractors. This specialization means their entire team understands plumbing business challenges, seasonal demand fluctuations, and emergency service dynamics. They don't spread expertise across unrelated industries.
+            </p>
+
+            <h3>Transparent Operations</h3>
+            <p>
+                Unlike the "black box" approach many agencies use, Hook Agency provides detailed monthly documentation of every action taken. You'll see exactly what work is completed and how it drives results. Monthly reporting calls with your Account Manager ensure complete transparency and alignment.
+            </p>
+
+            <h3>Proven Results</h3>
+            <p>
+                Clients consistently report dramatic improvements in lead quality and volume. One client noted experiencing "unimaginable" differences after three months, surpassing 30 years of previous business performance. A roofing client scaled from under $1M to $15M revenue—with Hook as their long-term partner.
+            </p>
+
+            <h3>Dedicated Account Management</h3>
+            <p>
+                Your business receives a dedicated Account Manager and Strategy Team. These professionals are accessible, knowledgeable, and committed to your success. Clients praise their proactive communication and willingness to go above and beyond expectations.
+            </p>
+
+            <!-- Testimonial -->
+            <div class="testimonial">
+                <p>
+                    "Our oldest roofing client has gone from under 1M to now scaling to 15M. We consider it a massive honor to be a long-term partner with these guys."
+                </p>
+                <div class="testimonial-author">— Skyler McDaniel, Account Manager at Hook Agency</div>
+            </div>
+
+            <h3>Strategic Focus</h3>
+            <p>
+                Hook Agency specializes in Google marketing—SEO, PPC, and website design—to maintain elite-level expertise. They deliberately avoid diluting their focus by spreading into social media marketing, video production, or other services. This concentrated approach ensures "heavy duty" results in their core competencies.
+            </p>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="section">
+            <h2>Hook Agency vs. Other Marketing Approaches</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Aspect</th>
+                        <th>Hook Agency</th>
+                        <th>Other Agencies</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Industry Focus</strong></td>
+                        <td>Home services specialists</td>
+                        <td>Generalist across industries</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Transparency</strong></td>
+                        <td>Monthly detailed documentation</td>
+                        <td>Often unclear reporting</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Website Ownership</strong></td>
+                        <td>You own everything</td>
+                        <td>Agency controls website</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Account Management</strong></td>
+                        <td>Dedicated personal team</td>
+                        <td>Shared or minimal support</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Lead Quality</strong></td>
+                        <td>Qualified, high-intent leads</td>
+                        <td>Mixed quality, often tire-kickers</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ROI Focus</strong></td>
+                        <td>Maximized results tracking</td>
+                        <td>Activity-focused reporting</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Implementation</strong></td>
+                        <td>Aggressive, vigorous action</td>
+                        <td>Often minimal effort</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Client Journey -->
+        <div class="section">
+            <h2>Your Journey with Hook Agency</h2>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <h4>Step 1: Intro Call</h4>
+                    <p>20-minute initial conversation to understand your goals and how Hook can help you grow your plumbing business.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Step 2: Strategy Meeting</h4>
+                    <p>60-minute deep-dive video call covering processes, expectations, and a customized proposal tailored to your business.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Step 3: Onboarding</h4>
+                    <p>Meet your Account Manager and Strategy Team. Seamless transition with comprehensive business information gathering.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Step 4: Website Design</h4>
+                    <p>Custom website design and marketing strategy presented for your feedback before going live.</p>
+                </div>
+
+                <div class="service-card">
+                    <h4>Step 5: Monthly Review</h4>
+                    <p>Regular one-hour reporting calls tracking results, discussing work completed, and adapting strategies for maximum impact.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <h3>How soon can I expect results?</h3>
+            <p>
+                Clients typically see significant increases in high-quality leads in the 2nd to 3rd month of partnership. Results vary based on location, competition, and current marketing foundation, but Hook's proven strategies consistently deliver.
+            </p>
+
+            <h3>Why is a yearly commitment required?</h3>
+            <p>
+                Marketing success is a marathon, not a sprint. A yearly commitment allows Hook to implement and optimize long-term strategies that drive sustainable growth. Quick fixes yield temporary results, while their approach builds a solid foundation for enduring success.
+            </p>
+
+            <h3>What makes Hook different from other agencies?</h3>
+            <p>
+                Hook specializes exclusively in home services with singular focus on Google marketing. This specialization creates "heavy duty" results versus generalist agencies. They're selective about clients, maintain transparent operations, and employees follow customized quarterly education curriculum to stay current with industry best practices.
+            </p>
+
+            <h3>Do I own my website and accounts?</h3>
+            <p>
+                Absolutely. You have complete ownership of your website, Google Ads account, Google Business Profile, and all other marketing assets. You can take them anywhere anytime. This fundamental principle ensures you maintain complete control of your marketing.
+            </p>
+
+            <h3>What if my company is early-stage?</h3>
+            <p>
+                Hook specializes in growth-mode companies generating $3M-$15M in revenue. Early-stage businesses have different needs and constraints. Hook focuses on businesses ready to scale aggressively, allowing them to deliver maximum value to growth-phase companies.
+            </p>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section" id="contact">
+            <h2>Ready to Transform Your Plumbing Business?</h2>
+            <p>
+                Join the 150+ contractors who trust Hook Agency to dominate local search results and generate qualified leads. Book your free 20-minute intro call today and discover how we can help you scale from $3M to $15M+ in revenue.
+            </p>
+            <a href="https://hookagency.com/" class="cta-button-white" target="_blank">Visit Hook Agency Now</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Hook Agency - Premium Digital Marketing for Plumbing & Home Services</p>
+        <p>
+            Learn more about our services at 
+            <a href="https://hookagency.com/" class="footer-link" target="_blank">hookagency.com</a>
+        </p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7;">
+            Specializing in SEO, PPC Management, and Custom Website Design for Growth-Mode Home Service Companies
+        </p>
+    </footer>
+</body>
+</html>
